@@ -1,0 +1,1 @@
+[Status of the original WatchDog AuraBot](https://www.spigotmc.org/threads/killaura-detection.143226/page-9#post-2578573)
